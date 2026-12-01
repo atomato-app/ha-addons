@@ -1,3 +1,9 @@
+## 0.8.6 — 2026-12-01
+
+* Improvements on dashboard locking
+* Improvements when interviewing a Zigbee device
+* No more regularly reporting atomato automations
+
 ## 0.8.5 — 2026-11-25
 
 * Devices and automations registry for tooling
