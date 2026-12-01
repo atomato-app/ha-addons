@@ -1,3 +1,7 @@
+## 0.8.7 — 2026-12-01
+
+* Important update: Christmas mode 🎅
+
 ## 0.8.6 — 2026-12-01
 
 * Improvements on dashboard locking
