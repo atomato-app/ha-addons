@@ -1,3 +1,7 @@
+## 0.8.8 — 2026-12-08
+
+* Devices management improved
+
 ## 0.8.7 — 2026-12-01
 
 * Important update: Christmas mode 🎅
