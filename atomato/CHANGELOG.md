@@ -1,3 +1,9 @@
+## 0.8.9 — 2026-12-10
+
+* Devices control implemented for setup
+* Automations logic shown in setup
+* Cover orientation on dashboards
+
 ## 0.8.8 — 2026-12-08
 
 * Devices management improved
