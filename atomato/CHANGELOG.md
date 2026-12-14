@@ -1,6 +1,6 @@
 ## 1.0.0 — 2026-12-14
 
-This is a big redesign off the app which also brings new features.
+This is a big redesign of the app which also brings new features.
 * Cover direction improvements
 * Dashboard elements redesign, Atomato design system
 * Dashboard sections placing removed
