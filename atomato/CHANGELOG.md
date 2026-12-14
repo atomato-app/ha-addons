@@ -1,3 +1,14 @@
+## 1.0.0 — 2026-12-14
+
+This is a big redesign off the app which also brings new features.
+* Cover direction improvements
+* Dashboard elements redesign, Atomato design system
+* Dashboard sections placing removed
+* API for upcoming mobile app release
+* Offline/cached state
+* Hyphe-nation
+* Interactive sun graph
+
 ## 0.8.9 — 2026-12-10
 
 * Devices control implemented for setup
