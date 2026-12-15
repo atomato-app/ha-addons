@@ -1,3 +1,8 @@
+## 1.0.1 — 2026-12-15
+
+* Curtains icon fix
+* Logging network errors
+
 ## 1.0.0 — 2026-12-14
 
 This is a big redesign of the app which also brings new features.
