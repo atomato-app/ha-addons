@@ -1,3 +1,9 @@
+## 1.0.2 — 2026-12-18
+
+* Fetching data from websocket instead of REST API
+* Fix for unexpected scrolling on dashboard
+* Sensor detail view improved
+
 ## 1.0.1 — 2026-12-15
 
 * Curtains icon fix
