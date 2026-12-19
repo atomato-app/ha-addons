@@ -1,3 +1,10 @@
+## 1.0.3 — 2026-12-19
+
+* Atomato notifications scripts per user
+* Cloudflare tunnel setup streamlined
+* Curtains open/close buttons improved
+* Sensor history loading skeleton improved
+
 ## 1.0.2 — 2026-12-18
 
 * Fetching data from websocket instead of REST API
