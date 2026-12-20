@@ -1,3 +1,8 @@
+## 1.0.5 — 2026-12-20
+
+* Self-updating capabilities
+* Reading the port of HA, not assuming 8123
+
 ## 1.0.4 — 2026-12-20
 
 * Temporary access from setup portal
