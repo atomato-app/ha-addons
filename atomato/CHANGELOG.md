@@ -1,3 +1,7 @@
+## 1.0.4 — 2026-12-20
+
+* Temporary access from setup portal
+
 ## 1.0.3 — 2026-12-19
 
 * Atomato notifications scripts per user
