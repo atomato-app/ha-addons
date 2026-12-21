@@ -1,3 +1,8 @@
+## 1.0.6 — 2026-12-21
+
+* Climate history loading state improved
+* Zigbee2MQTT install streamlined
+
 ## 1.0.5 — 2026-12-20
 
 * Self-updating capabilities
