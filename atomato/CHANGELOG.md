@@ -1,3 +1,8 @@
+## 1.0.7 — 2026-12-24
+
+* Atomato Zigbee2MQTT converters support
+* Reordering dashboard elements view revamped
+
 ## 1.0.6 — 2026-12-21
 
 * Climate history loading state improved
