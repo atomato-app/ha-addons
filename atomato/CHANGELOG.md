@@ -1,3 +1,10 @@
+## 1.0.8 — 2026-12-30
+
+* New edit view
+* Zigbee2MQTT converters improved
+* Zigbee2MQTT log reading capabilities
+* Sensor HA precision respected
+
 ## 1.0.7 — 2026-12-24
 
 * Atomato Zigbee2MQTT converters support
