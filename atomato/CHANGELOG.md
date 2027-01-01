@@ -1,3 +1,8 @@
+## 1.0.9 — 2027-01-01
+
+* Camera tile added
+* Detail view button bugfix
+
 ## 1.0.8 — 2026-12-30
 
 * New edit view
